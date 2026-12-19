@@ -18,10 +18,10 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Sample Output
-
+```
 Enter a string: Hello World
 Hello World
-
+```
 ## Result
 
 Thus, the Python program to read a string from the user and print it was written, executed, and verified successfully.
